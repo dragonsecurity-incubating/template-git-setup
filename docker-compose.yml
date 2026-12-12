@@ -187,7 +187,7 @@ services:
       - forgejo_net
 
   renovate:
-    image: renovate/renovate:39@sha256:99198d61d3c837085bdc94e0eafb1d57de3ecbfdc2e5e994817e589f71eacd16
+    image: renovate/renovate:39@sha256:f2209c61a9c3c8c74ac58eecb5f15ec43651f1ba694aa33493ff2062b90ff4d3
     container_name: renovate
     restart: unless-stopped
     environment:
